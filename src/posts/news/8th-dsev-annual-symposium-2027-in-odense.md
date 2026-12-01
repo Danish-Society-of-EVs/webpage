@@ -3,6 +3,9 @@ title: 8th DSEV Annual Symposium 2027 in Odense
 date: 2026-11-25
 author: Javier Donoso-Quezada & Yuya Hayashi
 ---
+Registration and abstract submission are now open!
+Sign up here: [8th DSEV Annual Symposium 2027](https://forms.gle/jJNo5vwVwCvM5dPPA)
+
 We are pleased to invite you to the 8th annual meeting of DSEV on **March 4, 2027**
 
 # Venue
