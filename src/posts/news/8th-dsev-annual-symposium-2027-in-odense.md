@@ -24,7 +24,25 @@ University of Nantes \
 
 ## *How to sign up*
 
-Registration and abstract submission will open on December 1, 2026.
+We invite abstract submissions for oral and poster presentations. Registration and abstract submission are via: [8th DSEV Annual Symposium 2027.](https://forms.gle/jJNo5vwVwCvM5dPPA)
+
+## *Registration fee*
+
+Registration for the symposium is linked to a DSEV membership, and the payment of the membership fee of DKK 200 will grant you voting access to the DSEV General Assembly, which takes place during the symposium. This fee also covers breakfast, coffee, and lunch at the symposium. However, if you want to participate in the evening dinner at 6 pm, it will cost an additional DKK 200 (note the price increase).
+
+The Board has decided to implement "No-show fees" of DKK 500 in anticipation of minimising the food waste. If unforeseen circumstances prevent you from attending, we kindly ask that you pass your dinner ticket on to another participant so it can be used in your place to avoid the no-show fee.
+
+## *Paymentmethod options*
+
+#### 1. Individual payment – bank transfer
+
+\[Important] BEFORE registration, please pay the fees upfront to DSEV's bank account: reg no. 9070 account no. 2075432421 with your name indicated in the bank transfer. The date of the payment is needed during the registration process. 
+
+#### 2. Group payment – electronic invoice
+
+Group payment is accepted through an electronic invoice sent to a single person in charge of the payment on behalf of the group. During the registration process, please indicate the name of the person in charge. 
+
+\[Important] When all group participants are registered, the responsible person should contact the Treasurer *Malene Jørgensen* ([maljoe@rn.dk](mailto:maljoe@rn.dk)) specifying EAN and the total number of group participants, with or without the dinner option, to trigger an electronic invoice.
 
 # Abstract submission
 
